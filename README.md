@@ -34,6 +34,7 @@ An evidence-first knowledge assistant that answers questions from a team workspa
 ## Selected work
 
 - [AskBase](https://github.com/SoraMaemesa01/askbase) — cited-answer AI knowledge assistant
+- [Portfolio site](https://github.com/SoraMaemesa01/SoraMaemesa01.github.io) — public portfolio build and navigation experience
 - [Hweva Tech website](https://github.com/SoraMaemesa01/hweva-tech-website) — digital product design and development website
 - [Hweva Tech demo](https://github.com/SoraMaemesa01/hwevatech) — business website experiment
 - [Mastering Git](https://github.com/SoraMaemesa01/mastering_git) — Git learning and practice repository
